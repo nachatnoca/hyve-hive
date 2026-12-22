@@ -1,6 +1,6 @@
 # Hyve Hive
 
-This project was created on GitHub and cloned to a local drive.
+Senior career moves deserve the same rigor as a major business decision. This project was created to help leaders understand a company in depth before they decide to join it.
 
 ## Purpose
 
